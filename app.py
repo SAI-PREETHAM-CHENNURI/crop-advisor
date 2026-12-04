@@ -20,7 +20,7 @@ MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 
 try:
     pool = mysql.connector.pooling.MySQLConnectionPool(
-        pool_size=5, autocommit=True,
+        pool_name="crop", pool_size=5, autocommit=True,
         host=os.environ.get("MYSQL_HOST", "localhost"),
         user=os.environ.get("MYSQL_USER", "root"),
         password=os.environ.get("MYSQL_PASSWORD", ""),
