@@ -24,7 +24,9 @@ try:
         host=os.environ.get("MYSQL_HOST", "localhost"),
         user=os.environ.get("MYSQL_USER", "root"),
         password=os.environ.get("MYSQL_PASSWORD", ""),
-        database=os.environ.get("MYSQL_DB", "crop_advisor"))
+        database=os.environ.get("MYSQL_DB", "crop_advisor"),
+        port=int(os.environ.get("MYSQL_PORT", "3306")),
+        **({"ssl_disabled": False, "ssl_verify_cert": False} if os.environ.get("MYSQL_SSL") else {}))
 except Exception as e:
     print("MySQL connection failed:", e)
     print("Check MYSQL_USER and MYSQL_PASSWORD in the .env file, and run schema.sql in Workbench first.")
