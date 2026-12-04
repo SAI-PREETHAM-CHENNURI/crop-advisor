@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+joblib
+requests
+mysql-connector-python
+scikit-learn==1.7.2
