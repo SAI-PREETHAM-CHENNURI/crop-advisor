@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crop Advice Slip</title>
+<link rel="stylesheet" href="slip.css">
+<style>
+  body { background: #fff; }
+  .slip { max-width: 780px; margin: 0 auto; padding: 28px; }
+  .slip-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #12372A; padding-bottom: 12px; }
+  .slip-head h1 { margin: 0; font-size: 24px; color: #12372A; }
+  .farmer { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin: 16px 0; font-size: 15px; }
+  .crop-box { background: #EAF3E4; border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; display: flex; align-items: center; gap: 16px; border-left: 6px solid #F2B531; }
+  .crop-box b { font-size: 22px; color: #12372A; display: block; }
+  .sec { margin-bottom: 16px; break-inside: avoid; }
+  .slip-foot { font-size: 12px; color: #6B7363; border-top: 1px solid #E3E5DC; padding-top: 10px; margin-top: 20px; }
+  @page { size: A4; margin: 14mm; }
+  @media print { .no-print { display: none; } .slip { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="slip">
+  <p class="no-print"><button class="btn" onclick="window.print()" data-t="print">Print slip</button></p>
+  <div class="slip-head">
+    <h1 data-t="slip_title">Crop Advice Slip</h1>
+    <span id="date"></span>
+  </div>
+  <div class="farmer">
+    <div><span data-t="name">Farmer name</span>: <b id="sName"></b></div>
+    <div><span data-t="village">Village</span>: <b id="sVillage"></b></div>
+    <div><span data-t="district">District</span>: <b id="sDistrict"></b></div>
+    <div><span data-t="date">Date</span>: <b id="sDate"></b></div>
+    <div><span data-t="officer">Officer</span>: <b id="sOfficer"></b></div>
+  </div>
+  <div class="crop-box">
+    <div id="sImg"></div>
+    <div>
+      <span data-t="crop_chosen">Suggested crop</span>
+      <b id="sCrop"></b>
+      <span id="sConf"></span>
+    </div>
+  </div>
+  <div class="two">
+    <div class="sec"><h3 data-t="why">Why this crop</h3><p class="small" data-t="why_note"></p><div id="sWhy"></div></div>
+    <div class="sec"><h3 data-t="facts">Dataset facts</h3><div id="sFacts"></div></div>
+  </div>
+  <div class="sec" id="sTips"></div>
+  <div class="slip-foot" data-t="slip_footer"></div>
+</div>
+<script src="common.js"></script>
+<script src="slip.js"></script>
+</body>
+</html>

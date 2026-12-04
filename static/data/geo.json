@@ -1,0 +1,864 @@
+{
+ "Telangana": {
+  "Adilabad": [
+   "Adilabad",
+   "Boath",
+   "Utnoor",
+   "Indervelly"
+  ],
+  "Bhadradri Kothagudem": [
+   "Kothagudem",
+   "Bhadrachalam",
+   "Yellandu",
+   "Aswaraopeta"
+  ],
+  "Hanumakonda": [
+   "Hanumakonda",
+   "Kazipet",
+   "Parkal",
+   "Elkathurthy"
+  ],
+  "Hyderabad": [
+   "Secunderabad",
+   "Charminar",
+   "Golconda",
+   "Khairatabad"
+  ],
+  "Jagtial": [
+   "Jagtial",
+   "Korutla",
+   "Metpalle",
+   "Dharmapuri"
+  ],
+  "Jangaon": [
+   "Jangaon",
+   "Station Ghanpur",
+   "Bachannapet",
+   "Zaffergadh"
+  ],
+  "Jayashankar Bhupalpally": [
+   "Bhupalpally",
+   "Mahadevpur",
+   "Kataram",
+   "Chityal"
+  ],
+  "Jogulamba Gadwal": [
+   "Gadwal",
+   "Alampur",
+   "Itikyal",
+   "Dharur"
+  ],
+  "Kamareddy": [
+   "Kamareddy",
+   "Banswada",
+   "Yellareddy",
+   "Bichkunda"
+  ],
+  "Karimnagar": [
+   "Karimnagar",
+   "Huzurabad",
+   "Choppadandi",
+   "Manakondur"
+  ],
+  "Khammam": [
+   "Khammam",
+   "Madhira",
+   "Wyra",
+   "Sattupalli"
+  ],
+  "Kumuram Bheem Asifabad": [
+   "Asifabad",
+   "Kagaznagar",
+   "Sirpur",
+   "Jainoor"
+  ],
+  "Mahabubabad": [
+   "Mahabubabad",
+   "Dornakal",
+   "Thorrur",
+   "Kesamudram"
+  ],
+  "Mahabubnagar": [
+   "Mahabubnagar",
+   "Jadcherla",
+   "Devarkadra",
+   "Bhoothpur"
+  ],
+  "Mancherial": [
+   "Mancherial",
+   "Bellampalli",
+   "Luxettipet",
+   "Chennur"
+  ],
+  "Medak": [
+   "Medak",
+   "Toopran",
+   "Ramayampet",
+   "Narsapur"
+  ],
+  "Medchal-Malkajgiri": [
+   "Medchal",
+   "Malkajgiri",
+   "Keesara",
+   "Ghatkesar"
+  ],
+  "Mulugu": [
+   "Mulugu",
+   "Eturnagaram",
+   "Venkatapur",
+   "Govindaraopet"
+  ],
+  "Nagarkurnool": [
+   "Nagarkurnool",
+   "Achampet",
+   "Kalwakurthy",
+   "Kollapur"
+  ],
+  "Nalgonda": [
+   "Nalgonda",
+   "Miryalaguda",
+   "Devarakonda",
+   "Nakrekal"
+  ],
+  "Narayanpet": [
+   "Narayanpet",
+   "Makthal",
+   "Maddur",
+   "Utkoor"
+  ],
+  "Nirmal": [
+   "Nirmal",
+   "Bhainsa",
+   "Khanapur",
+   "Mudhole"
+  ],
+  "Nizamabad": [
+   "Nizamabad",
+   "Armoor",
+   "Bodhan",
+   "Balkonda"
+  ],
+  "Peddapalli": [
+   "Peddapalli",
+   "Ramagundam",
+   "Sultanabad",
+   "Manthani"
+  ],
+  "Rajanna Sircilla": [
+   "Sircilla",
+   "Vemulawada",
+   "Ellanthakunta",
+   "Konaraopet"
+  ],
+  "Rangareddy": [
+   "Shamshabad",
+   "Chevella",
+   "Ibrahimpatnam",
+   "Maheshwaram"
+  ],
+  "Sangareddy": [
+   "Sangareddy",
+   "Zaheerabad",
+   "Patancheru",
+   "Narayankhed"
+  ],
+  "Siddipet": [
+   "Siddipet",
+   "Dubbak",
+   "Gajwel",
+   "Husnabad"
+  ],
+  "Suryapet": [
+   "Suryapet",
+   "Kodad",
+   "Huzurnagar",
+   "Tungaturthi"
+  ],
+  "Vikarabad": [
+   "Vikarabad",
+   "Tandur",
+   "Parigi",
+   "Kodangal"
+  ],
+  "Wanaparthy": [
+   "Wanaparthy",
+   "Kothakota",
+   "Atmakur",
+   "Pebbair"
+  ],
+  "Warangal": [
+   "Warangal",
+   "Narsampet",
+   "Wardhannapet",
+   "Nekkonda"
+  ],
+  "Yadadri Bhuvanagiri": [
+   "Bhongir",
+   "Yadagirigutta",
+   "Choutuppal",
+   "Alair"
+  ]
+ },
+ "Andhra Pradesh": {
+  "Alluri Sitharama Raju": [
+   "Paderu",
+   "Araku Valley",
+   "Chintapalle",
+   "Rampachodavaram"
+  ],
+  "Anakapalli": [
+   "Anakapalle",
+   "Narsipatnam",
+   "Yelamanchili",
+   "Chodavaram"
+  ],
+  "Ananthapuramu": [
+   "Anantapur",
+   "Gooty",
+   "Tadipatri",
+   "Uravakonda"
+  ],
+  "Annamayya": [
+   "Rayachoti",
+   "Madanapalle",
+   "Rajampet",
+   "Pileru"
+  ],
+  "Bapatla": [
+   "Bapatla",
+   "Chirala",
+   "Repalle",
+   "Parchur"
+  ],
+  "Chittoor": [
+   "Chittoor",
+   "Punganur",
+   "Kuppam",
+   "Palamaner"
+  ],
+  "Dr. B.R. Ambedkar Konaseema": [
+   "Amalapuram",
+   "Mummidivaram",
+   "Razole",
+   "Ravulapalem"
+  ],
+  "East Godavari": [
+   "Rajahmundry",
+   "Kovvur",
+   "Nidadavole",
+   "Anaparthi"
+  ],
+  "Eluru": [
+   "Eluru",
+   "Nuzvid",
+   "Chintalapudi",
+   "Jangareddigudem"
+  ],
+  "Guntur": [
+   "Guntur",
+   "Tenali",
+   "Mangalagiri",
+   "Ponnur"
+  ],
+  "Kakinada": [
+   "Kakinada",
+   "Pithapuram",
+   "Peddapuram",
+   "Samalkot"
+  ],
+  "Krishna": [
+   "Machilipatnam",
+   "Gudivada",
+   "Pedana",
+   "Avanigadda"
+  ],
+  "Kurnool": [
+   "Kurnool",
+   "Adoni",
+   "Yemmiganur",
+   "Pattikonda"
+  ],
+  "Nandyal": [
+   "Nandyal",
+   "Dhone",
+   "Banaganapalle",
+   "Allagadda"
+  ],
+  "NTR": [
+   "Vijayawada",
+   "Nandigama",
+   "Tiruvuru",
+   "Jaggayyapeta"
+  ],
+  "Palnadu": [
+   "Narasaraopet",
+   "Sattenapalli",
+   "Macherla",
+   "Vinukonda"
+  ],
+  "Parvathipuram Manyam": [
+   "Parvathipuram",
+   "Palakonda",
+   "Salur",
+   "Kurupam"
+  ],
+  "Prakasam": [
+   "Ongole",
+   "Markapur",
+   "Kanigiri",
+   "Giddalur"
+  ],
+  "Sri Potti Sriramulu Nellore": [
+   "Nellore",
+   "Kavali",
+   "Kovur",
+   "Atmakur (Nellore)"
+  ],
+  "Sri Sathya Sai": [
+   "Puttaparthi",
+   "Hindupur",
+   "Dharmavaram",
+   "Kadiri"
+  ],
+  "Srikakulam": [
+   "Srikakulam",
+   "Palasa",
+   "Tekkali",
+   "Amadalavalasa"
+  ],
+  "Tirupati": [
+   "Tirupati",
+   "Srikalahasti",
+   "Chandragiri",
+   "Sullurpeta"
+  ],
+  "Visakhapatnam": [
+   "Visakhapatnam",
+   "Bheemunipatnam",
+   "Anandapuram",
+   "Pendurthi"
+  ],
+  "Vizianagaram": [
+   "Vizianagaram",
+   "Bobbili",
+   "Cheepurupalli",
+   "Nellimarla"
+  ],
+  "West Godavari": [
+   "Bhimavaram",
+   "Tadepalligudem",
+   "Tanuku",
+   "Narasapuram"
+  ],
+  "YSR Kadapa": [
+   "Kadapa",
+   "Proddatur",
+   "Pulivendula",
+   "Jammalamadugu"
+  ]
+ },
+ "Karnataka": {
+  "Bagalkot": [
+   "Bagalkot",
+   "Badami",
+   "Jamkhandi",
+   "Mudhol"
+  ],
+  "Ballari": [
+   "Ballari",
+   "Sandur",
+   "Siruguppa",
+   "Kurugodu"
+  ],
+  "Belagavi": [
+   "Belagavi",
+   "Gokak",
+   "Athani",
+   "Bailhongal"
+  ],
+  "Bengaluru Rural": [
+   "Doddaballapura",
+   "Hoskote",
+   "Devanahalli",
+   "Nelamangala"
+  ],
+  "Bengaluru Urban": [
+   "Yelahanka",
+   "Anekal",
+   "Bengaluru North",
+   "Bengaluru East"
+  ],
+  "Bidar": [
+   "Bidar",
+   "Bhalki",
+   "Basavakalyan",
+   "Humnabad"
+  ],
+  "Chamarajanagar": [
+   "Chamarajanagar",
+   "Kollegal",
+   "Gundlupet",
+   "Yelandur"
+  ],
+  "Chikkaballapur": [
+   "Chikkaballapur",
+   "Chintamani",
+   "Gauribidanur",
+   "Sidlaghatta"
+  ],
+  "Chikkamagaluru": [
+   "Chikkamagaluru",
+   "Kadur",
+   "Tarikere",
+   "Mudigere"
+  ],
+  "Chitradurga": [
+   "Chitradurga",
+   "Hiriyur",
+   "Challakere",
+   "Holalkere"
+  ],
+  "Dakshina Kannada": [
+   "Mangaluru",
+   "Puttur",
+   "Bantwal",
+   "Sullia"
+  ],
+  "Davanagere": [
+   "Davanagere",
+   "Harihar",
+   "Channagiri",
+   "Jagalur"
+  ],
+  "Dharwad": [
+   "Dharwad",
+   "Hubballi",
+   "Kalghatgi",
+   "Kundgol"
+  ],
+  "Gadag": [
+   "Gadag",
+   "Ron",
+   "Nargund",
+   "Shirhatti"
+  ],
+  "Hassan": [
+   "Hassan",
+   "Arsikere",
+   "Belur",
+   "Channarayapatna"
+  ],
+  "Haveri": [
+   "Haveri",
+   "Ranebennur",
+   "Byadgi",
+   "Savanur"
+  ],
+  "Kalaburagi": [
+   "Kalaburagi",
+   "Sedam",
+   "Aland",
+   "Chittapur"
+  ],
+  "Kodagu": [
+   "Madikeri",
+   "Virajpet",
+   "Somwarpet",
+   "Kushalnagar"
+  ],
+  "Kolar": [
+   "Kolar",
+   "Malur",
+   "Bangarapet",
+   "Mulbagal"
+  ],
+  "Koppal": [
+   "Koppal",
+   "Gangavathi",
+   "Kushtagi",
+   "Yelburga"
+  ],
+  "Mandya": [
+   "Mandya",
+   "Maddur",
+   "Malavalli",
+   "Srirangapatna"
+  ],
+  "Mysuru": [
+   "Mysuru",
+   "Nanjangud",
+   "T. Narasipura",
+   "Hunsur"
+  ],
+  "Raichur": [
+   "Raichur",
+   "Sindhanur",
+   "Manvi",
+   "Lingsugur"
+  ],
+  "Ramanagara": [
+   "Ramanagara",
+   "Channapatna",
+   "Kanakapura",
+   "Magadi"
+  ],
+  "Shivamogga": [
+   "Shivamogga",
+   "Bhadravati",
+   "Sagara",
+   "Shikaripura"
+  ],
+  "Tumakuru": [
+   "Tumakuru",
+   "Tiptur",
+   "Sira",
+   "Kunigal"
+  ],
+  "Udupi": [
+   "Udupi",
+   "Kundapura",
+   "Karkala",
+   "Byndoor"
+  ],
+  "Uttara Kannada": [
+   "Karwar",
+   "Sirsi",
+   "Kumta",
+   "Dandeli"
+  ],
+  "Vijayanagara": [
+   "Hosapete",
+   "Hagaribommanahalli",
+   "Kudligi",
+   "Harapanahalli"
+  ],
+  "Vijayapura": [
+   "Vijayapura",
+   "Indi",
+   "Sindagi",
+   "Basavana Bagewadi"
+  ],
+  "Yadgir": [
+   "Yadgir",
+   "Shahapur",
+   "Surpur",
+   "Gurmitkal"
+  ]
+ },
+ "Tamil Nadu": {
+  "Ariyalur": [
+   "Ariyalur",
+   "Jayankondam",
+   "Udayarpalayam",
+   "Sendurai"
+  ],
+  "Chengalpattu": [
+   "Chengalpattu",
+   "Madurantakam",
+   "Tambaram",
+   "Tirukalukundram"
+  ],
+  "Chennai": [
+   "Egmore",
+   "Tondiarpet",
+   "Guindy",
+   "Perambur"
+  ],
+  "Coimbatore": [
+   "Pollachi",
+   "Mettupalayam",
+   "Sulur",
+   "Valparai"
+  ],
+  "Cuddalore": [
+   "Cuddalore",
+   "Chidambaram",
+   "Panruti",
+   "Virudhachalam"
+  ],
+  "Dharmapuri": [
+   "Dharmapuri",
+   "Harur",
+   "Palacode",
+   "Pennagaram"
+  ],
+  "Dindigul": [
+   "Dindigul",
+   "Palani",
+   "Oddanchatram",
+   "Kodaikanal"
+  ],
+  "Erode": [
+   "Erode",
+   "Bhavani",
+   "Gobichettipalayam",
+   "Perundurai"
+  ],
+  "Kallakurichi": [
+   "Kallakurichi",
+   "Ulundurpet",
+   "Sankarapuram",
+   "Chinnasalem"
+  ],
+  "Kanchipuram": [
+   "Kanchipuram",
+   "Sriperumbudur",
+   "Walajabad",
+   "Uthiramerur"
+  ],
+  "Kanyakumari": [
+   "Nagercoil",
+   "Thuckalay",
+   "Marthandam",
+   "Kuzhithurai"
+  ],
+  "Karur": [
+   "Karur",
+   "Kulithalai",
+   "Aravakurichi",
+   "Krishnarayapuram"
+  ],
+  "Krishnagiri": [
+   "Krishnagiri",
+   "Hosur",
+   "Denkanikottai",
+   "Uthangarai"
+  ],
+  "Madurai": [
+   "Madurai",
+   "Melur",
+   "Usilampatti",
+   "Thirumangalam"
+  ],
+  "Mayiladuthurai": [
+   "Mayiladuthurai",
+   "Sirkazhi",
+   "Kuthalam",
+   "Tharangambadi"
+  ],
+  "Nagapattinam": [
+   "Nagapattinam",
+   "Vedaranyam",
+   "Kilvelur",
+   "Thirukkuvalai"
+  ],
+  "Namakkal": [
+   "Namakkal",
+   "Rasipuram",
+   "Tiruchengode",
+   "Paramathi Velur"
+  ],
+  "Nilgiris": [
+   "Udhagamandalam",
+   "Coonoor",
+   "Kotagiri",
+   "Gudalur"
+  ],
+  "Perambalur": [
+   "Perambalur",
+   "Veppanthattai",
+   "Kunnam",
+   "Alathur"
+  ],
+  "Pudukkottai": [
+   "Pudukkottai",
+   "Aranthangi",
+   "Gandarvakottai",
+   "Illuppur"
+  ],
+  "Ramanathapuram": [
+   "Ramanathapuram",
+   "Paramakudi",
+   "Rameswaram",
+   "Mudukulathur"
+  ],
+  "Ranipet": [
+   "Ranipet",
+   "Arakkonam",
+   "Walajapet",
+   "Sholinghur"
+  ],
+  "Salem": [
+   "Salem",
+   "Attur",
+   "Omalur",
+   "Mettur"
+  ],
+  "Sivaganga": [
+   "Sivaganga",
+   "Karaikudi",
+   "Devakottai",
+   "Manamadurai"
+  ],
+  "Tenkasi": [
+   "Tenkasi",
+   "Sankarankovil",
+   "Kadayanallur",
+   "Shenkottai"
+  ],
+  "Thanjavur": [
+   "Thanjavur",
+   "Kumbakonam",
+   "Pattukkottai",
+   "Papanasam"
+  ],
+  "Theni": [
+   "Theni",
+   "Periyakulam",
+   "Bodinayakanur",
+   "Cumbum"
+  ],
+  "Thoothukudi": [
+   "Thoothukudi",
+   "Kovilpatti",
+   "Tiruchendur",
+   "Srivaikuntam"
+  ],
+  "Tiruchirappalli": [
+   "Tiruchirappalli",
+   "Srirangam",
+   "Lalgudi",
+   "Musiri"
+  ],
+  "Tirunelveli": [
+   "Tirunelveli",
+   "Palayamkottai",
+   "Ambasamudram",
+   "Nanguneri"
+  ],
+  "Tirupathur": [
+   "Tirupathur",
+   "Vaniyambadi",
+   "Ambur",
+   "Natrampalli"
+  ],
+  "Tiruppur": [
+   "Tiruppur",
+   "Avinashi",
+   "Dharapuram",
+   "Udumalaipettai"
+  ],
+  "Tiruvallur": [
+   "Tiruvallur",
+   "Ponneri",
+   "Gummidipoondi",
+   "Tiruttani"
+  ],
+  "Tiruvannamalai": [
+   "Tiruvannamalai",
+   "Arani",
+   "Cheyyar",
+   "Polur"
+  ],
+  "Tiruvarur": [
+   "Tiruvarur",
+   "Mannargudi",
+   "Nannilam",
+   "Thiruthuraipoondi"
+  ],
+  "Vellore": [
+   "Vellore",
+   "Gudiyatham",
+   "Katpadi",
+   "Anaicut"
+  ],
+  "Viluppuram": [
+   "Viluppuram",
+   "Tindivanam",
+   "Gingee",
+   "Vikravandi"
+  ],
+  "Virudhunagar": [
+   "Virudhunagar",
+   "Sivakasi",
+   "Rajapalayam",
+   "Aruppukkottai"
+  ]
+ },
+ "Kerala": {
+  "Alappuzha": [
+   "Alappuzha",
+   "Cherthala",
+   "Kuttanad",
+   "Kayamkulam"
+  ],
+  "Ernakulam": [
+   "Kochi",
+   "Aluva",
+   "Muvattupuzha",
+   "Perumbavoor"
+  ],
+  "Idukki": [
+   "Thodupuzha",
+   "Munnar",
+   "Kattappana",
+   "Peermade"
+  ],
+  "Kannur": [
+   "Kannur",
+   "Thalassery",
+   "Taliparamba",
+   "Payyannur"
+  ],
+  "Kasaragod": [
+   "Kasaragod",
+   "Kanhangad",
+   "Manjeshwar",
+   "Nileshwar"
+  ],
+  "Kollam": [
+   "Kollam",
+   "Karunagappally",
+   "Kottarakkara",
+   "Punalur"
+  ],
+  "Kottayam": [
+   "Kottayam",
+   "Changanassery",
+   "Pala",
+   "Vaikom"
+  ],
+  "Kozhikode": [
+   "Kozhikode",
+   "Vadakara",
+   "Koyilandy",
+   "Thamarassery"
+  ],
+  "Malappuram": [
+   "Malappuram",
+   "Manjeri",
+   "Tirur",
+   "Perinthalmanna"
+  ],
+  "Palakkad": [
+   "Palakkad",
+   "Chittur",
+   "Ottapalam",
+   "Mannarkkad"
+  ],
+  "Pathanamthitta": [
+   "Pathanamthitta",
+   "Adoor",
+   "Thiruvalla",
+   "Ranni"
+  ],
+  "Thiruvananthapuram": [
+   "Thiruvananthapuram",
+   "Neyyattinkara",
+   "Attingal",
+   "Nedumangad"
+  ],
+  "Thrissur": [
+   "Thrissur",
+   "Chalakudy",
+   "Kodungallur",
+   "Irinjalakuda"
+  ],
+  "Wayanad": [
+   "Kalpetta",
+   "Mananthavady",
+   "Sulthan Bathery",
+   "Vythiri"
+  ]
+ }
+}

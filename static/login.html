@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crop Advisor - Login</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme">
+<div class="login-page">
+  <a class="replay" href="intro.html">&#9654; Replay intro</a>
+  <div class="login-art">
+    <h1>Grow <span>Smarter.</span><br>Harvest <span>Better.</span></h1>
+    <p>Enter your soil values and get the best crop for your field, with simple care tips in five languages.</p>
+  </div>
+  <div class="login-box">
+    <div class="brand" style="color: #12372A; padding-left: 0">
+      <span class="brand-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12372A" stroke-width="2"><path d="M12 21V10M12 10C12 6 9 3 4 3c0 5 3 7 8 7zM12 13c0-4 3-7 8-7 0 5-3 7-8 7z"/></svg></span>
+      Crop Advisor
+    </div>
+    <h2>Welcome back</h2>
+    <p class="small">Login to continue</p>
+    <form onsubmit="doLogin(event)">
+      <label>Username<input id="user" autocomplete="username" autofocus></label>
+      <label>Password<input id="pass" type="password" autocomplete="current-password"></label>
+      <span class="err" id="loginErr"></span>
+      <button class="btn big" style="justify-content: center">Login</button>
+    </form>
+    <div class="hint">
+      Demo logins<br>
+      Admin: <b>admin</b> / <b>admin123</b><br>
+      Extension officer: <b>officer</b> / <b>officer123</b>
+    </div>
+  </div>
+</div>
+<script>
+async function doLogin(e) {
+  e.preventDefault()
+  var res = await fetch("/api/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ username: document.getElementById("user").value, password: document.getElementById("pass").value })
+  })
+  var data = await res.json()
+  if (!res.ok) {
+    document.getElementById("loginErr").textContent = data.detail || "Login failed"
+    return
+  }
+  localStorage.setItem("token", data.token)
+  location = "index.html"
+}
+</script>
+</body>
+</html>

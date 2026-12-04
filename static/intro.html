@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crop Advisor</title>
+<style>
+  * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      linear-gradient(180deg, rgba(8, 32, 23, 0.80) 0%, rgba(8, 32, 23, 0.52) 45%, rgba(8, 32, 23, 0.82) 100%),
+      url("img/bg/intro.jpg") center / cover no-repeat fixed,
+      #12372A;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    padding: 18px 0;
+    transition: opacity 0.6s ease;
+  }
+  body.fade-out { opacity: 0; }
+
+  .header { text-align: center; margin-bottom: 18px; padding: 0 14px; }
+  .header h1 {
+    font-family: Georgia, "Palatino Linotype", "Noto Serif", serif;
+    font-size: 54px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin: 0 0 12px;
+    background: linear-gradient(180deg, #FFFFFF 30%, #F2B531 130%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.55));
+  }
+  .header h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    margin: 12px auto 0;
+    border-radius: 3px;
+    background: #F2B531;
+  }
+  .header p { margin: 0; font-size: 20px; letter-spacing: 0.4px; color: #F4F8EE; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
+
+  .stage {
+    position: relative;
+    width: min(92vw, 980px, calc(62vh * 1280 / 576));
+    aspect-ratio: 1280 / 576;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    background: #0b221a;
+    touch-action: none;
+    cursor: grab;
+  }
+  .stage:active { cursor: grabbing; }
+
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    pointer-events: none;
+  }
+
+  @media (max-width: 600px) {
+    .stage {
+      width: 92vw;
+      aspect-ratio: 4 / 3;
+    }
+    video { object-position: 90% center; }
+    .header h1 { font-size: 38px; letter-spacing: 2px; }
+    .header p { font-size: 16px; }
+  }
+
+  .error-box {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    background: rgba(11, 34, 26, 0.92);
+    color: #F2B531;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .water-target {
+    position: absolute;
+    left: 34%;
+    bottom: 6%;
+    transform: translateX(-50%);
+    width: 110px;
+    height: 38px;
+    border-radius: 50%;
+    border: 3px dashed #F2B531;
+    background: rgba(242, 181, 49, 0.2);
+    box-shadow: 0 0 20px rgba(242, 181, 49, 0.45);
+    animation: pulse 1.3s infinite ease-in-out;
+    transition: transform 0.2s, background 0.2s, opacity 0.3s;
+    pointer-events: none;
+  }
+  .water-target.hot {
+    background: rgba(242, 181, 49, 0.55);
+    transform: translateX(-50%) scale(1.12);
+  }
+
+  .hint {
+    position: absolute;
+    left: 34%;
+    bottom: 20%;
+    transform: translateX(-50%);
+    background: rgba(18, 55, 42, 0.85);
+    border: 1px solid rgba(242, 181, 49, 0.6);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    pointer-events: none;
+    animation: floatDown 1s infinite ease-in-out;
+    transition: opacity 0.3s;
+  }
+
+  .ripple {
+    position: absolute;
+    left: 34%;
+    bottom: 8%;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    transform: translate(-50%, 50%) scale(0);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .ripple.active { animation: rippleOut 0.8s ease-out forwards; }
+
+  .progress-bar {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 0%;
+    background: #F2B531;
+  }
+
+  .tagline {
+    margin: 22px 18px 0;
+    max-width: 640px;
+    text-align: center;
+    font-family: Georgia, "Palatino Linotype", "Noto Serif", serif;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.45;
+    color: #FFF3D6;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+  }
+  .tagline::before {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 3px;
+    margin: 0 auto 14px;
+    border-radius: 3px;
+    background: #F2B531;
+  }
+
+  @media (max-width: 600px) { .tagline { font-size: 18px; margin-top: 16px; } }
+
+  .skip {
+    margin-top: 16px;
+    color: #F2B531;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  @keyframes pulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.4; } }
+  @keyframes floatDown {
+    0%, 100% { transform: translate(-50%, 0); }
+    50% { transform: translate(-50%, 7px); }
+  }
+  @keyframes rippleOut {
+    0% { transform: translate(-50%, 50%) scale(0.5); opacity: 1; }
+    100% { transform: translate(-50%, 50%) scale(8); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Crop Advisor</h1>
+    <p id="msg">Drag down or click to plant the crop in the water</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <video id="clip" src="video.mp4" muted playsinline preload="auto"></video>
+    <div class="error-box" id="errorBox">
+      Could not load "video.mp4".<br>Make sure video.mp4 is in the exact same folder as intro.html.
+    </div>
+    <div class="hint" id="hint">▼ Drag down to plant</div>
+    <div class="water-target" id="target"></div>
+    <div class="ripple" id="ripple"></div>
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <p class="tagline">Every good harvest begins with the right crop choice.</p>
+
+  <a class="skip" id="skipLink" href="login.html">Skip Intro →</a>
+
+<script>
+  // ====== SETTINGS ======
+  const START_TIME = 0.33;            // Set to 0 if you already trimmed the start of the clip
+  const NEXT_PAGE  = "login.html"; // Change to your actual Crop Advisor page
+  // ======================
+
+  document.getElementById("skipLink").href = NEXT_PAGE;
+
+  const clip = document.getElementById("clip");
+  const errorBox = document.getElementById("errorBox");
+  const stage = document.getElementById("stage");
+  const target = document.getElementById("target");
+  const hint = document.getElementById("hint");
+  const ripple = document.getElementById("ripple");
+  const progressBar = document.getElementById("progressBar");
+  const msg = document.getElementById("msg");
+
+  let endTime = 1.03;
+  let dragging = false;
+  let moved = false;
+  let startY = 0;
+  let progress = 0;
+  let completed = false;
+
+  clip.addEventListener("error", () => {
+    errorBox.style.display = "flex";
+    hint.style.display = "none";
+    target.style.display = "none";
+  });
+
+  clip.addEventListener("loadedmetadata", () => {
+    endTime = clip.duration || 1.03;
+    clip.currentTime = Math.min(START_TIME, endTime - 0.1);
+  });
+
+  function setProgress(p) {
+    progress = Math.max(0, Math.min(1, p));
+    const t = START_TIME + progress * (endTime - START_TIME);
+    if (Number.isFinite(t)) {
+      clip.currentTime = t;
+    }
+    progressBar.style.width = (progress * 100) + "%";
+    target.classList.toggle("hot", progress > 0.6);
+  }
+
+  function springBack() {
+    const step = () => {
+      if (dragging || completed) return;
+      progress *= 0.85;
+      if (progress < 0.02) {
+        setProgress(0);
+        return;
+      }
+      setProgress(progress);
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  function completePlanting() {
+    if (completed) return;
+    completed = true;
+    dragging = false;
+
+    hint.style.opacity = "0";
+    target.style.opacity = "0";
+    msg.textContent = "Crop planted! Opening Crop Advisor...";
+
+    clip.play().catch(() => {});
+    progressBar.style.width = "100%";
+
+    const remainingMs = Math.max(150, (endTime - clip.currentTime) * 1000);
+    setTimeout(() => ripple.classList.add("active"), remainingMs * 0.6);
+    setTimeout(() => document.body.classList.add("fade-out"), remainingMs + 450);
+    setTimeout(() => { window.location.href = NEXT_PAGE; }, remainingMs + 1050);
+  }
+
+  stage.addEventListener("pointerdown", (e) => {
+    if (completed) return;
+    dragging = true;
+    moved = false;
+    startY = e.clientY;
+    stage.setPointerCapture(e.pointerId);
+  });
+
+  stage.addEventListener("pointermove", (e) => {
+    if (!dragging || completed) return;
+    const deltaY = e.clientY - startY;
+    if (Math.abs(deltaY) > 6) moved = true;
+
+    const dragDistance = stage.clientHeight * 0.4;
+    setProgress(deltaY / dragDistance);
+
+    if (progress >= 0.92) {
+      completePlanting();
+    }
+  });
+
+  stage.addEventListener("pointerup", () => {
+    if (!dragging || completed) return;
+    dragging = false;
+
+    // Clicking/tapping also smoothly plays the planting animation
+    if (!moved || progress >= 0.75) {
+      completePlanting();
+    } else {
+      springBack();
+    }
+  });
+</script>
+</body>
+</html>
