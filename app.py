@@ -39,17 +39,17 @@ def sql(query, args=(), write=False):
     if not args:
         query = query.replace("%%", "%")
     con = pool.get_connection()
-    cur = con.cursor(dictionary=True)
-    cur.execute(query, args)
-    if write:
-        last = cur.lastrowid
-        cur.close()
+    try:
+        cur = con.cursor(dictionary=True)
+        try:
+            cur.execute(query, args)
+            if write:
+                return cur.lastrowid
+            return cur.fetchall()
+        finally:
+            cur.close()
+    finally:
         con.close()
-        return last
-    rows = cur.fetchall()
-    cur.close()
-    con.close()
-    return rows
 
 
 def pwd(p):
